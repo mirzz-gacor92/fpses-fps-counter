@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10141d">
+    <title>FPSES</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>FPSES</h1>
+        <p>FPS Monitoring System</p>
+        <span>by GYRA</span>
+    </header>
+
+    <main>
+        <section class="preview">
+            <div class="preview-label">FPS PREVIEW</div>
+            <div id="fpsDisplay">60 FPS</div>
+            <p>Live Preview</p>
+        </section>
+
+        <section class="settings">
+            <h2>General Settings</h2>
+
+            <div class="setting">
+                <label>FPS Counter</label>
+                <input type="checkbox" id="fpsToggle" checked>
+            </div>
+
+            <div class="setting">
+                <label>FPS Color</label>
+                <input type="color" id="fpsColor" value="#65e6a3">
+            </div>
+
+            <div class="setting">
+                <label>FPS Size</label>
+                <input type="range" id="fpsSize" min="12" max="50" value="24">
+            </div>
+
+            <div class="setting">
+                <label>FPS Rotate</label>
+                <input type="range" id="fpsRotate" min="0" max="360" value="0">
+            </div>
+
+            <div class="setting">
+                <label>FPS Update (MS)</label>
+                <input type="range" id="fpsMs" min="100" max="1000" step="50" value="500">
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

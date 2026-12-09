@@ -1,0 +1,170 @@
+
+/* =================================
+   FPSES - GYRA
+   Main Stylesheet
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #10141d;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    padding: 22px;
+}
+
+/* HEADER */
+
+header {
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: 800;
+    color: #65e6a3;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #a0aabb;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+header span {
+    display: inline-block;
+    color: #65e6a3;
+    font-size: 11px;
+    margin-top: 8px;
+    letter-spacing: 2px;
+}
+
+
+/* FPS PREVIEW */
+
+.preview {
+    position: relative;
+    min-height: 170px;
+    width: 100%;
+
+    background: #1a2230;
+    border: 1px solid #303b4d;
+    border-radius: 16px;
+    padding: 22px;
+
+    text-align: center;
+    margin-bottom: 25px;
+
+    box-shadow: 0 8px 25px #00000030;
+
+    overflow: hidden;
+    }
+
+
+.preview-label {
+    color: #8997aa;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+#fpsDisplay {
+    position: absolute;
+    left: 50%;
+    top: 55%;
+
+    color: #65e6a3;
+    font-size: 32px;
+    font-weight: bold;
+
+    transform: translate(-50%, -50%);
+    transition: 0.2s;
+
+    touch-action: none;
+    user-select: none;
+    cursor: grab;
+    z-index: 2;
+}
+
+.preview p {
+    color: #8997aa;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+/* SETTINGS */
+
+.settings {
+    background: #1a2230;
+    border: 1px solid #303b4d;
+    border-radius: 16px;
+    padding: 20px;
+}
+
+.settings h2 {
+    font-size: 17px;
+    margin-bottom: 20px;
+    color: #65e6a3;
+}
+
+.setting {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 0;
+    border-bottom: 1px solid #303b4d;
+}
+
+.setting:last-child {
+    border-bottom: none;
+}
+
+.setting label {
+    font-size: 14px;
+    color: #dce3ee;
+}
+
+/* INPUTS */
+
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    accent-color: #65e6a3;
+}
+
+input[type="color"] {
+    width: 42px;
+    height: 30px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="range"] {
+    width: 120px;
+    accent-color: #65e6a3;
+    cursor: pointer;
+}
+
+/* MOBILE */
+
+@media (max-width: 400px) {
+    body {
+        padding: 16px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    .setting label {
+        font-size: 13px;
+    }
+}
